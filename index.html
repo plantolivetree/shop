@@ -3,244 +3,394 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>شکوفه زیتون | محصولات درجه یک زیتون رودبار</title>
-  <meta name="description" content="شکوفه زیتون - عرضه مستقیم زیتون، روغن زیتون و محصولات محلی رودبار با ضمانت کیفیت و ارسال به سراسر ایران">
+  <title>شکوفه زیتون | زیتون درجه یک رودبار</title>
+  <meta name="description" content="شکوفه زیتون - عرضه مستقیم زیتون و روغن زیتون رودبار">
   <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
   <style>
-    :root {
-      --bg: #0f241d;
-      --card: #112d24;
-      --gold: #d4a017;
-      --gold-grad: linear-gradient(135deg, #f6d365, #fda085, #d4a017);
-      --dark: #0a1c17;
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
     }
-    * {margin:0;padding:0;box-sizing:border-box;}
+
     body {
-      font-family: 'Vazirmatn', system-ui, sans-serif;
-      background: var(--bg);
-      color: #e0f2e9;
+      font-family: 'Vazirmatn', sans-serif;
+      background: #0b1e16;
       min-height: 100vh;
-      padding: 20px 10px 120px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      position: relative;
       background-image: 
-        radial-gradient(circle at 20% 80%, rgba(212,160,23,0.15) 0%, transparent 50%),
-        radial-gradient(circle at 80% 20%, rgba(212,160,23,0.1) 0%, transparent 50%);
+        radial-gradient(circle at 10% 20%, rgba(198, 161, 59, 0.05) 0%, transparent 30%),
+        radial-gradient(circle at 90% 70%, rgba(198, 161, 59, 0.05) 0%, transparent 30%);
     }
-    .card {
-      max-width: 420px;
-      margin: 0 auto;
-      background: linear-gradient(145deg, #1a3c34, #112d24);
-      border: 3px solid transparent;
-      border-radius: 32px;
+
+    /* کارت ویزیت مینیمال و لوکس */
+    .business-card {
+      max-width: 400px;
+      width: 100%;
+      background: #132b21;
+      border-radius: 28px;
       overflow: hidden;
-      box-shadow: 
-        0 20px 60px rgba(0,0,0,0.8),
-        0 0 30px rgba(212,160,23,0.15);
-      background-clip: padding-box;
+      box-shadow: 0 25px 50px -8px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(212, 175, 55, 0.2);
       position: relative;
-      animation: float 8s ease-in-out infinite;
     }
-    .card::before {
-      content: '';
-      position: absolute;
-      inset: -3px;
-      background: var(--gold-grad);
-      border-radius: 32px;
-      z-index: -1;
-      opacity: 0.6;
-    }
-    @keyframes float {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-12px); }
-    }
-    header {
-      background: var(--gold-grad);
-      color: var(--dark);
+
+    /* هدر ساده با طلا */
+    .card-header {
+      background: linear-gradient(165deg, #b49450, #d4af37, #c6a13b);
+      padding: 40px 20px 30px;
       text-align: center;
-      padding: 50px 20px 40px;
       position: relative;
-      overflow: hidden;
     }
-    header::after {
-      content: '🫒';
-      font-size: 100px;
-      position: absolute;
-      top: -30px;
-      left: 50%;
-      transform: translateX(-50%);
-      opacity: 0.15;
-      pointer-events: none;
-    }
-    h1 {
-      font-size: clamp(36px, 10vw, 56px);
+
+    .card-header h1 {
+      font-size: 48px;
       font-weight: 900;
-      letter-spacing: 1px;
-      text-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      color: #0a1f15;
+      letter-spacing: -0.5px;
+      line-height: 1.2;
+      text-shadow: 0 2px 5px rgba(255, 215, 0, 0.3);
+      margin-bottom: 15px;
     }
-    .tagline {
-      font-size: clamp(16px, 4.5vw, 20px);
-      margin-top: 10px;
-      font-weight: 600;
-      opacity: 0.95;
-    }
-    .info {padding: 35px 25px; text-align: center;}
-    .highlight {
-      background: rgba(255,255,255,0.08);
-      backdrop-filter: blur(10px);
-      padding: 22px;
-      border-radius: 20px;
-      margin: 25px 0;
-      font-size: clamp(17px, 5vw, 20px);
-      line-height: 1.9;
-      border: 1px solid rgba(212,160,23,0.3);
-      box-shadow: 0 8px 25px rgba(0,0,0,0.3);
-    }
-    .phones {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-      gap: 18px;
-      margin: 35px 0;
-    }
-    .phone {
-      background: rgba(255,255,255,0.1);
-      border: 2px solid var(--gold);
-      border-radius: 24px;
-      padding: 20px 12px;
-      transition: all 0.4s ease;
-      backdrop-filter: blur(8px);
-    }
-    .phone:hover {
-      transform: translateY(-8px) scale(1.05);
-      background: rgba(212,160,23,0.2);
-      box-shadow: 0 15px 30px rgba(212,160,23,0.25);
-    }
-    .phone i {
-      font-size: 36px;
-      color: var(--gold);
-      margin-bottom: 10px;
-    }
-    .phone a {
-      color: #fff;
-      text-decoration: none;
-      font-weight: bold;
-      font-size: clamp(16px, 4.5vw, 19px);
-      display: block;
+
+    /* تایپ‌رایتر در هدر */
+    .header-typewriter {
+      background: rgba(0, 0, 0, 0.15);
+      padding: 10px 20px;
+      border-radius: 50px;
+      display: inline-block;
       direction: ltr;
+      backdrop-filter: blur(4px);
+      margin-top: 5px;
     }
-    .instagram {
-      margin-top: 35px;
+
+    .typewriter-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      font-size: 18px;
+      font-weight: 600;
+      color: #1f2e22;
     }
-    .instagram a {
-      display: inline-flex;
+
+    .static-text {
+      color: #1a2c1f;
+      font-weight: 700;
+    }
+
+    .dynamic-text {
+      color: #1f3a28;
+      font-weight: 700;
+      position: relative;
+      min-width: 140px;
+      text-align: center;
+    }
+
+    .dynamic-text::after {
+      content: '|';
+      animation: blink 0.7s infinite;
+      margin-right: 3px;
+      color: #1f3a28;
+      font-weight: 400;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    /* محتوای کارت */
+    .card-body {
+      padding: 30px 24px;
+    }
+
+    /* آدرس - مینیمال و خوانا */
+    .address-row {
+      display: flex;
       align-items: center;
       gap: 12px;
-      background: linear-gradient(45deg, #833ab4, #fd1d1d, #fcb045);
-      color: white;
-      padding: 16px 32px;
-      border-radius: 50px;
-      font-size: 20px;
-      font-weight: bold;
-      text-decoration: none;
-      box-shadow: 0 10px 30px rgba(131,58,180,0.4);
-      transition: all 0.3s;
+      background: rgba(0, 0, 0, 0.25);
+      border-radius: 18px;
+      padding: 16px 18px;
+      margin-bottom: 30px;
+      border: 1px solid rgba(212, 175, 55, 0.15);
+      direction: rtl;
     }
-    .instagram a:hover {
-      transform: scale(1.08);
-      box-shadow: 0 15px 40px rgba(131,58,180,0.6);
-    }
-    .fixed {
-      position: fixed;
-      bottom: 0; left: 0; right: 0;
-      background: rgba(10,28,23,0.97);
-      backdrop-filter: blur(15px);
-      border-top: 3px solid var(--gold);
-      padding: 16px 20px;
-      display: flex;
-      gap: 14px;
-      z-index: 999;
-      flex-wrap: wrap;
-      justify-content: center;
-      box-shadow: 0 -10px 30px rgba(0,0,0,0.5);
-    }
-    .btn {
-      flex: 1;
-      min-width: 100px;
-      padding: 18px 10px;
-      border-radius: 50px;
-      text-align: center;
-      font-weight: bold;
-      font-size: clamp(15px, 4vw, 17px);
-      text-decoration: none;
+
+    .address-icon {
+      width: 42px;
+      height: 42px;
+      background: #d4af37;
+      border-radius: 12px;
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 10px;
-      transition: all 0.3s;
-      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+      color: #0a1f15;
+      font-size: 20px;
+      flex-shrink: 0;
     }
-    .btn.tel {
-      background: var(--gold-grad);
-      color: var(--dark);
+
+    .address-text {
+      flex: 1;
+      font-size: 17px;
+      color: #e8e6d5;
+      line-height: 1.6;
     }
-    .btn.ig {
-      background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+
+    .address-text strong {
+      color: #d4af37;
+      font-weight: 700;
+      margin-left: 5px;
+    }
+
+    /* شماره‌های تماس - طراحی ساده و شفاف */
+    .phones-section {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 30px;
+    }
+
+    .phone-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      border-radius: 60px;
+      padding: 12px 20px 12px 16px;
+      text-decoration: none;
       color: white;
+      transition: all 0.2s ease;
     }
-    .btn:hover {
-      transform: translateY(-4px) scale(1.05);
-      box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+
+    .phone-item:hover {
+      background: rgba(212, 175, 55, 0.1);
+      border-color: #d4af37;
+      transform: translateX(-4px);
     }
+
+    .phone-icon {
+      width: 44px;
+      height: 44px;
+      background: linear-gradient(145deg, #d4af37, #b18b2c);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #0a1f15;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+
+    .phone-number {
+      flex: 1;
+      font-size: 20px;
+      font-weight: 600;
+      direction: ltr;
+      text-align: left;
+      letter-spacing: 1px;
+      color: #f5f0e0;
+    }
+
+    .phone-label {
+      font-size: 13px;
+      color: #b4a27a;
+      margin-right: auto;
+      padding-right: 10px;
+    }
+
+    /* اینستاگرام - دکمه اصلی */
+    .instagram-section {
+      text-align: center;
+      margin: 30px 0 20px;
+    }
+
+    .instagram-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      background: linear-gradient(135deg, #833ab4, #e1306c, #f77737);
+      color: white;
+      padding: 18px 40px;
+      border-radius: 60px;
+      font-size: 22px;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 10px 25px rgba(225, 48, 108, 0.35);
+      transition: 0.2s ease;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      width: 100%;
+      max-width: 320px;
+    }
+
+    .instagram-button:hover {
+      transform: scale(1.02);
+      box-shadow: 0 15px 30px rgba(225, 48, 108, 0.5);
+    }
+
+    /* دکمه شناور ساده - فقط یک تماس سریع */
+    .quick-call {
+      position: fixed;
+      bottom: 25px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #d4af37;
+      color: #0a1f15;
+      padding: 14px 30px;
+      border-radius: 60px;
+      font-size: 18px;
+      font-weight: 700;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(5px);
+      z-index: 100;
+      transition: 0.2s ease;
+    }
+
+    .quick-call:hover {
+      background: #e6c257;
+      transform: translateX(-50%) translateY(-3px);
+    }
+
     @media (max-width: 400px) {
-      .fixed {padding: 12px 10px; gap: 10px;}
-      .btn {font-size: 14px;}
+      .card-header h1 { font-size: 42px; }
+      .phone-number { font-size: 18px; }
+      .instagram-button { font-size: 20px; padding: 16px 30px; }
+      .typewriter-container { font-size: 16px; }
     }
   </style>
 </head>
 <body>
 
-<div class="card">
-  <header>
+<div class="business-card">
+  
+  <!-- هدر با نام برند و تایپ‌رایتر -->
+  <div class="card-header">
     <h1>شکوفه زیتون</h1>
-    <div class="tagline">محصولات درجه یک زیتون رودبار</div>
-    <div class="tagline">ارسال سریع به سراسر ایران</div>
-  </header>
-
-  <div class="info">
-    <div class="highlight">
-      <strong>ایران - گیلان - رودبار</strong><br>
-      بلوار شهید انصاری، روبروی هتل زیتون
+    
+    <!-- تایپ‌رایتر در هدر -->
+    <div class="header-typewriter">
+      <div class="typewriter-container">
+        <span class="static-text">🫒</span>
+        <span class="dynamic-text" id="headerTypewriter"></span>
+      </div>
     </div>
+  </div>
 
-    <div class="phones">
-      <div class="phone">
-        <i class="fas fa-phone-volume"></i>
-        <a href="tel:09111393696">۰۹۱۱۱۳۹۳۶۹۶</a>
-      </div>
-      <div class="phone">
-        <i class="fas fa-phone-volume"></i>
-        <a href="tel:09373987024">۰۹۳۷۳۹۸۷۰۲۴</a>
-      </div>
-      <div class="phone">
-        <i class="fas fa-phone-volume"></i>
-        <a href="tel:09050405914">۰۹۰۵۰۴۰۵۹۱۴</a>
+  <!-- بدنه اصلی کارت -->
+  <div class="card-body">
+    
+    <!-- آدرس - واضح و مینیمال -->
+    <div class="address-row">
+      <div class="address-icon"><i class="fas fa-map-marker-alt"></i></div>
+      <div class="address-text">
+        <strong>گیلان - رودبار</strong> بلوار شهید انصاری، روبروی هتل زیتون
       </div>
     </div>
 
-    <div class="instagram">
-      <a href="https://instagram.com/shokoofehzeyton" target="_blank">
-        <i class="fab fa-instagram"></i> @shokoofehzeyton
+    <!-- سه شماره تماس - ساده و هدفمند -->
+    <div class="phones-section">
+      
+      <a href="tel:09111393696" class="phone-item">
+        <div class="phone-icon"><i class="fas fa-phone"></i></div>
+        <span class="phone-number">۰۹۱۱ ۱۳۹ ۳۶۹۶</span>
+        <span class="phone-label">شماره ۱</span>
+      </a>
+
+      <a href="tel:09373987024" class="phone-item">
+        <div class="phone-icon"><i class="fas fa-phone"></i></div>
+        <span class="phone-number">۰۹۳۷ ۳۹۸ ۷۰۲۴</span>
+        <span class="phone-label">شماره ۲</span>
+      </a>
+
+      <a href="tel:09050405914" class="phone-item">
+        <div class="phone-icon"><i class="fas fa-phone"></i></div>
+        <span class="phone-number">۰۹۰۵ ۰۴۰ ۵۹۱۴</span>
+        <span class="phone-label">شماره ۳</span>
+      </a>
+    </div>
+
+    <!-- اینستاگرام - CTA اصلی -->
+    <div class="instagram-section">
+      <a href="https://instagram.com/shokoofehzeyton" target="_blank" class="instagram-button">
+        <i class="fab fa-instagram"></i>
+        shokoofehzeyton
       </a>
     </div>
   </div>
 </div>
 
-<!-- دکمه‌های ثابت پایین -->
-<div class="fixed">
-  <a href="tel:09111393696" class="btn tel"><i class="fas fa-phone"></i> تماس ۱</a>
-  <a href="tel:09373987024" class="btn tel"><i class="fas fa-phone"></i> تماس ۲</a>
-  <a href="tel:09050405914" class="btn tel"><i class="fas fa-phone"></i> تماس ۳</a>
-  <a href="https://instagram.com/shokoofehzeyton" target="_blank" class="btn ig"><i class="fab fa-instagram"></i> اینستاگرام</a>
-</div>
+<!-- دکمه شناور ساده برای تماس سریع -->
+<a href="tel:09111393696" class="quick-call">
+  <i class="fas fa-phone"></i>
+  تماس سریع
+</a>
+
+<script>
+  (function() {
+    // لیست پیام‌های کوتاه و تاثیرگذار
+    const messages = [
+      "رودبار • زیتون درجه یک",
+      "طعم اصیل زیتون",
+      "روغن زیتون فوق‌بکر",
+      "ارسال به سراسر ایران",
+      "کیفیت درجه یک",
+      "هدیه‌ای از طبیعت",
+      "سفره سالم با زیتون",
+      "عرضه مستقیم از باغ",
+      "خالص و ارگانیک",
+      "گیلان • رودبار"
+    ];
+
+    let index = 0;
+    let charIndex = 0;
+    let isDeleting = false;
+    let currentText = '';
+    const element = document.getElementById('headerTypewriter');
+    
+    if (!element) return;
+
+    function typeEffect() {
+      const fullText = messages[index];
+      
+      if (isDeleting) {
+        currentText = fullText.substring(0, charIndex - 1);
+        charIndex--;
+      } else {
+        currentText = fullText.substring(0, charIndex + 1);
+        charIndex++;
+      }
+
+      element.textContent = currentText;
+
+      if (!isDeleting && charIndex === fullText.length) {
+        isDeleting = true;
+        setTimeout(typeEffect, 2000); // مکث قبل از پاک کردن
+      } else if (isDeleting && charIndex === 0) {
+        isDeleting = false;
+        index = (index + 1) % messages.length;
+        setTimeout(typeEffect, 200); // مکث قبل از تایپ بعدی
+      } else {
+        const speed = isDeleting ? 50 : 100;
+        setTimeout(typeEffect, speed);
+      }
+    }
+
+    // شروع انیمیشن
+    typeEffect();
+  })();
+</script>
 
 </body>
 </html>
